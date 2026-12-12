@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>실버상식</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <section id="start">
+      <h1>실버상식</h1>
+      <p class="sub">10문제 · 문제당 15초</p>
+      <div id="categories" class="list"></div>
+    </section>
+
+    <section id="quiz" hidden>
+      <div class="status">
+        <span id="progress"></span>
+        <span id="time"></span>
+      </div>
+      <progress id="bar" max="15" aria-hidden="true"></progress>
+      <h2 id="question" tabindex="-1"></h2>
+      <div id="choices" class="list"></div>
+      <div id="feedback" aria-live="polite"></div>
+      <button id="next" class="primary" type="button" hidden></button>
+    </section>
+
+    <section id="result" hidden>
+      <h2 id="score" tabindex="-1"></h2>
+      <p id="best" class="sub"></p>
+      <div id="wrong"></div>
+      <button id="again" class="primary" type="button">다시 하기</button>
+    </section>
+  </main>
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
